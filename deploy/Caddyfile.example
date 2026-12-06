@@ -1,0 +1,23 @@
+# Replace esic-mcp.example.com with your DNS A-record pointing to the Oracle Linux ARM64 VPS.
+# Caddy automatically provisions and renews Let's Encrypt TLS certificates on ports 80/443.
+
+esic-mcp.example.com {
+    encode zstd gzip
+
+    @mcp_or_health {
+        path /mcp /mcp/* /health /excerpts/*
+    }
+
+    handle @mcp_or_health {
+        reverse_proxy 127.0.0.1:8765 {
+            flush_interval -1
+            header_up Host {host}
+            header_up X-Forwarded-Proto {scheme}
+            header_up X-Real-IP {remote_host}
+        }
+    }
+
+    handle {
+        respond "Not Found" 404
+    }
+}

@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "esic-max-knowledge": {
+      "command": "C:\\Users\\Mayank Shekhar\\Documents\\esic-max-plugin\\.venv\\Scripts\\python.exe",
+      "args": [
+        "-m",
+        "mcp_server.server"
+      ],
+      "env": {
+        "MAX_RUNTIME_DB": "C:\\Users\\Mayank Shekhar\\Documents\\ESIC_repos\\max_telegram_bot\\dist\\max_runtime.sqlite",
+        "MAX_LOCAL_CAS_SOURCES": "C:\\Users\\Mayank Shekhar\\Documents\\ESIC_repos\\max_telegram_bot\\dist\\local_cas_sources.json",
+        "MAX_ASSETS_DIR": "",
+        "MAX_EXCERPT_OUT_DIR": "C:\\Users\\Mayank Shekhar\\Documents\\esic-max-plugin\\.excerpts"
+      }
+    }
+  }
+}

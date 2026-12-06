@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "esic-max-knowledge": {
+      "url": "https://<your-domain>/mcp"
+    }
+  }
+}

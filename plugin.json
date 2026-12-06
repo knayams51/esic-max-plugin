@@ -1,0 +1,27 @@
+{
+  "name": "esic-max",
+  "displayName": "ESIC Max Legal & Administrative Counsel",
+  "version": "0.1.0",
+  "description": "Read-only QABERT-J statutory, circular, delegation, temporal currency, and Supreme Court jurisprudence counsel for Employees' State Insurance Corporation (ESIC).",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Look up the operative ESIC rules and CGHS reimbursement limits for an emergency cardiac stent in a non-empanelled private hospital.",
+    "Run a full CSMOP audit on whether a Medical Superintendent can sanction an urgent ₹18 lakh medical equipment purchase outside GeM.",
+    "Check the temporal supersession chain and Supreme Court precedents governing ESIC Section 45A assessment and Section 85B damages."
+  ],
+  "author": {
+    "name": "Mayank Shekhar"
+  },
+  "homepage": "https://github.com/knayams51/esic-max-plugin",
+  "repository": "https://github.com/knayams51/esic-max-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "esic",
+    "legal",
+    "csmop",
+    "audit",
+    "india",
+    "procurement",
+    "jurisprudence"
+  ]
+}

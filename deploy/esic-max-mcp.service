@@ -1,0 +1,23 @@
+[Unit]
+Description=ESIC Max Read-Only MCP Server (Streamable HTTP)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ubuntu
+Group=ubuntu
+WorkingDirectory=/opt/esic-max-plugin
+EnvironmentFile=/etc/esic-max-mcp/mcp.env
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/esic-max-plugin/.venv/bin/python -m mcp_server.server --transport streamable-http --host 127.0.0.1 --port 8765 --mount-path /mcp
+Restart=always
+RestartSec=5
+MemoryMax=2G
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadOnlyPaths=/opt/max-data
+ReadWritePaths=/opt/max-state/mcp_excerpts
+
+[Install]
+WantedBy=multi-user.target
